@@ -1,0 +1,453 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.color_1 {
+    background: #f8f2e0;
+}
+
+
+nav {
+    width: 100%;
+    height: 100px;
+    background: #4a2f1d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo h1 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+    transition: .4s;
+}
+
+nav ul li a::after {
+    content: " ";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 3px;
+    background: black;
+    transition: .4s;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+.qox {
+    color: #4a2f1d;
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    margin-top: 50px;
+    margin-right: 40px;
+}
+
+.wox {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-right: 40px;
+    font-size: 25px;
+    color: #4a2f1d;
+}
+
+.eox {
+    background-color: #7a552d;
+    font-size: 20px;
+    margin-left: 850px;
+    margin-top: 30px;
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+
+}
+
+.rox {
+    font-size: 30px;
+    color: #4a2f1d;
+    margin-left: 800px;
+    margin-top: 50px;
+
+}
+
+.tox {
+    display: flex;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.box {
+    border: solid white;
+    padding: 12px;
+    background-color: white;
+    height: 250px;
+    margin-left: 250px;
+}
+
+.box img {
+    width: 200px;
+}
+
+.oox {
+    display: flex;
+    justify-content: center;
+}
+
+.oox img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 140px;
+    margin-top: 30px;
+
+}
+
+
+.line {
+    width: 100%;
+    height: 4px;
+    background: black;
+    border-radius: 0;
+    margin: 0;
+}
+
+
+.pox {
+    justify-content: center;
+    display: flex;
+    margin-right: 135px;
+    margin-top: 20px;
+}
+
+.aox {
+    justify-content: center;
+    display: flex;
+    margin-right: 135px;
+    margin-top: 10px;
+}
+
+.sox img {
+    width: 2000px;
+    height: px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
+.dox {
+    font-size: 18px;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    color: black;
+}
+
+
+.fox {
+    background-color: red;
+    font-size: 20px;
+    margin-left: 850px;
+    margin-top: 30px;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.gox {
+    color: #000;
+    margin-left: 50px;
+    margin-top: 40px;
+    font-size: 50px;
+}
+
+.jox img {
+    margin-left: -1px;
+    margin-top: 100px;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+
+}
+
+.kox {
+    margin-left: 700px;
+    margin-top: 70px;
+}
+
+.deo {
+    display: flex;
+    justify-content: space-around;
+}
+
+.lox {
+    display: flex;
+    align-items: center;
+}
+
+.lox img {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.lox img {
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+}
+
+.zox img {
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+}
+
+.cox img {
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+}
+
+.xox img {
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+}
+
+.zox {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.cox {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.lox {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.xox {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.mox {
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.nox img {
+    border-radius: 20px;
+    width: 300px;
+    height: 300px;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+
+.sunday {
+    font-size: 30px;
+    margin-left: 450px;
+    margin-top: -300px;
+}
+
+.monday {
+    margin-left: 450px;
+    margin-top: 30px;
+
+}
+
+.tuesday {
+    margin-left: 700px;
+    margin-top: -20px;
+
+}
+
+
+.phone {
+    margin-top: 20px;
+    margin-left: 450px;
+    margin-right: 20px;
+}
+
+.wednesday {
+    margin-left: 450px;
+    margin-top: 30px;
+
+}
+
+.thursday {
+    margin-left: 700px;
+    margin-top: -20px;
+}
+
+.leader {
+    background-color: gold;
+    width: 250px;
+    font-size: 20px;
+    margin-left: 500px;
+    margin-top: 30px;
+    color: #000;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+.mission {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    margin-left: 900px;
+    margin-top: 50px;
+}
+
+.vision img {
+    width: 100%;
+    height: 100%;
+
+}
+
+@media (max-width:768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .logo {
+        margin-top: 10px;
+    }
+
+    nav ul {
+        display: grid;
+        margin-top: 10px;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .qox {
+        text-align : center;
+    }
+
+    .wox {
+        text-align: center;
+    }
+    .eox{
+        margin-left: 120px;
+    }
+    .rox{
+        margin-left: 90px;
+    }
+    .tox{
+        display: grid;
+        margin-left: -175px;
+    }
+    .box{
+        width: 230px;
+        margin-bottom: 20px;
+    }
+    .oox{
+        margin-left: 140px;
+    }
+    .pox{
+        margin-left: 140px;
+    }
+    .aox{
+        margin-left: 140px;
+    }
+    .sox img{
+        width: 100%;
+        margin-left: 2px;
+    }
+    .gox{
+        margin-left: 100px;
+    }
+    .deo{
+        display: grid;
+        gap: 25px;
+    }
+    .monday{
+        margin-right:-100px;
+    } 
+    .nox{
+        margin-left: -50px;
+    }
+    .sunday{
+        margin-right: -100px;
+        margin-top: 100px;
+        margin-bottom: 100px;
+        margin-left: 50px;
+    }
+    .monday{
+        margin-left: 140px;
+        margin-top: -60px;
+        
+    }
+    .tuesday{
+        display: grid;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+    .wednesday{
+        margin-left: 140px;
+        margin-top: 60px;
+    }
+    .thursday{
+         display: grid;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+    .leader{
+        margin-left: 100px;
+    }
+    .mission{
+        
+     margin-left: 200px;
+    }
+    .fox{
+        display: flex;
+        align-items: center;
+        margin-left: 200px;
+    }
+    .kox{
+          margin-left: 120px;
+          display: grid;
+          margin-bottom: 50px;
+    }
+}
